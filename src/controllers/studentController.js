@@ -9,7 +9,7 @@ export function createStudent(req,res){
         const student = new Student(req.body);
         student.save().then(()=> {
             res.json({
-                message: "Student created successfully"
+                message: "Student created successfully!"
             })
         
         }
